@@ -1,2 +1,2 @@
 # loan-calculator
-In this website we can calculate the interest of amount to be pay,emi per month and we can check tenure  
+A simple and interactive Loan Calculator web app that helps users estimate monthly payments, total interest, and overall repayment amount based on loan amount, interest rate, and tenure. Built with HTML, CSS, and JavaScript for a smooth and responsive experience.
